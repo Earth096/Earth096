@@ -9,6 +9,7 @@ Day job since June 2025: first AI hire at ExamWorks UK. Production and rollout s
 - Agents and tool use: multi-step workflows, MCP servers, structured outputs, human handover
 - Evaluation: ground-truth sets, blind comparison, failure taxonomy, regression gates for model and prompt changes
 - Document AI: OCR pipelines, claim extraction, per-sentence citations, contradiction and completeness checks
+- Retrieval and RAG: chunking, hybrid BM25 and dense search, reranking, citation grounding, abstention
 - Classification at volume: confidence gating, shadow-mode rollout, exceptions queues, audited accuracy
 - Automation: Python APIs, SQL, Microsoft Graph, n8n, REST integrations with existing operational systems
 - Native and security side projects: Swift/SwiftUI, FamilyControls, HMAC-signed remote commands
@@ -17,6 +18,7 @@ Day job since June 2025: first AI hire at ExamWorks UK. Production and rollout s
 
 | Project | What it shows |
 |---|---|
+| [grounded-rag-lab](https://github.com/Earth096/grounded-rag-lab) | Hybrid BM25 and dense retrieval, RRF fusion, reranking, cited answers or abstention, retrieval evals |
 | [llm-eval-harness](https://github.com/Earth096/llm-eval-harness) | Blind model comparison, failure types, CI gate that fails on regression |
 | [ar-exception-agent](https://github.com/Earth096/ar-exception-agent) | Order-to-cash exceptions: remittance matching, short-pay and dispute handling, human queue |
 | [document-citation-checker](https://github.com/Earth096/document-citation-checker) | Claims checked against source spans, unsupported and contradictory claims flagged |
